@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scale Sharp — Scale Smarter</title>
+  <meta name="description" content="Data-driven media buying that scales customer acquisition." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Montserrat:wght@800&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <div class="brand" aria-hidden="false">Scale Sharp</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Scale Smarter</h1>
+          <p class="lead">Data-driven media buying that grows customers — fast.</p>
+        </div>
+
+        <div class="hero-media" aria-hidden="false">
+          <div class="video-wrap">
+            <div class="video-overlay" aria-hidden="true"></div>
+            <!-- Replace src with your VSL (YouTube/Vimeo or self-hosted video) -->
+            <iframe id="vsl" src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0" title="Video Sales Letter" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <!-- Single Book CTA below the VSL — href includes access param so it works even if JS is slow/blocked -->
+        <div class="contact-cta" role="region" aria-label="Book a call">
+          <a id="bookBtn" class="btn btn-primary large" href="contact.html?access=1">Book a call</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section how">
+      <div class="container">
+        <h2>How we work</h2>
+        <div class="steps">
+          <div class="step">
+            <h3>1. Audit & Strategy</h3>
+            <p>We audit funnels, creatives, and tracking to design a growth plan that respects your unit economics.</p>
+          </div>
+          <div class="step">
+            <h3>2. Creative & Testing</h3>
+            <p>Fast creative testing to discover what actually converts, then we scale winners.</p>
+          </div>
+          <div class="step">
+            <h3>3. Full-funnel Media Buying</h3>
+            <p>Cross-channel campaigns (Meta, Google, TikTok) with daily optimization and data-driven bidding.</p>
+          </div>
+          <div class="step">
+            <h3>4. Scale & Optimize</h3>
+            <p>Focus on sustainable CAC and maximizing lifetime value as we grow spend.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="cards">
+          <div class="card">
+            <h4>Media Buying</h4>
+            <p>Campaign setup, budget allocation, daily optimization.</p>
+          </div>
+          <div class="card">
+            <h4>Creative Production</h4>
+            <p>Short-form & long-form creative, platform-tailored.</p>
+          </div>
+          <div class="card">
+            <h4>Analytics & Tracking</h4>
+            <p>Reliable tracking and attribution so decisions are confident.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Scale Sharp</div>
+      <div class="footer-right">
+        <nav class="socials" aria-label="Social links">
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </nav>
+        <div class="contact-email muted">Email: <a href="mailto:hello@scalesharp.com">hello@scalesharp.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
